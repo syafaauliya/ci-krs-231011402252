@@ -100,3 +100,5 @@ Recovery:
 Debugging:
 
     npm run latihan:debug     # 2 dari 5 test gagal; temukan bug di latihan-debug/hitungIpk.js
+
+    Continuous Testing menggunakan GitHub Actions.
