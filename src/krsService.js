@@ -47,7 +47,7 @@ function createKrsService(repo) {
       throw new ApiError(409, 'Mata kuliah sudah diambil');
     }
 
-    if (totalSks(kodes) + mk.sks > MAKS_SKS) {
+    if (totalSks(kodes) + mk.sks >= MAKS_SKS) {
       throw new ApiError(422, 'Total SKS melebihi 24');
     }
 
