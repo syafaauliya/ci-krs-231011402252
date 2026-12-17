@@ -1,3 +1,5 @@
+![CI KRS](https://github.com/syafaauliya/ci-krs-231011402252/actions/workflows/ci.yml/badge.svg)
+
 # Praktik Pertemuan 10–12 — API dan Halaman Web KRS
 
 API sederhana untuk latihan integration, regression, smoke, dan API testing (pertemuan 10),
