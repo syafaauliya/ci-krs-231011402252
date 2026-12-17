@@ -7,7 +7,7 @@ ditambah halaman web KRS untuk latihan otomasi UI dengan Playwright (pertemuan 1
 Server memakai modul bawaan Node.js (tanpa Express), jadi cukup Node.js 18 ke atas.
 
 ## Menjalankan
-
+s
     npm install
     npm start                 # API di http://localhost:3000
 
