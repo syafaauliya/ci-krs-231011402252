@@ -1,3 +1,5 @@
+![CI KRS](https://github.com/syafaauliya/ci-krs-231011402252/actions/workflows/ci.yml/badge.svg)
+
 # Praktik Pertemuan 10–12 — API dan Halaman Web KRS
 
 API sederhana untuk latihan integration, regression, smoke, dan API testing (pertemuan 10),
@@ -5,7 +7,7 @@ ditambah halaman web KRS untuk latihan otomasi UI dengan Playwright (pertemuan 1
 Server memakai modul bawaan Node.js (tanpa Express), jadi cukup Node.js 18 ke atas.
 
 ## Menjalankan
-
+s
     npm install
     npm start                 # API di http://localhost:3000
 
