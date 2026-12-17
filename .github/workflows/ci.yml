@@ -60,7 +60,10 @@ jobs:
           done
 
           curl -fsS http://localhost:3000/health
-          npm run regression
+
+          mkdir -p newman
+
+          npm run regression -- --reporters cli,json --reporter-json-export newman/report.json
 
       - name: Upload Newman Report
         if: always()
